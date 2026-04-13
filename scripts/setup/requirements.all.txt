@@ -40,7 +40,7 @@ watchdog
 build==0.8.0
 mypy==0.971
 mypy-protobuf==3.5.0
-protobuf==4.24.4
+protobuf==5.29.6
 types-protobuf==4.24.0.2
 
 cryptography

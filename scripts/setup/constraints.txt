@@ -57,7 +57,7 @@ contextlib2==21.6.0
     # via
     #   idf-component-manager
     #   schema
-cryptography==39.0.2
+cryptography==46.0.7
     # via
     #   -c constraints.esp32.txt
     #   -r requirements.all.txt
@@ -72,7 +72,7 @@ distlib==0.3.6
     # via virtualenv
 docopt==0.6.2
     # via pykwalify
-ecdsa==0.18.0
+ecdsa==0.19.2
     # via
     #   -r requirements.esp32.txt
     #   esptool
@@ -108,7 +108,7 @@ ipython==8.11.0
     # via -r requirements.all.txt
 jedi==0.18.2
     # via ipython
-jinja2==3.0.3
+jinja2==3.1.6
     # via -r requirements.build.txt
 jsonschema==4.17.3
     # via -r requirements.zephyr.txt
@@ -165,7 +165,7 @@ portpicker==1.5.2
     #   mobly
 prompt-toolkit==3.0.43
     # via ipython
-protobuf==4.24.4
+protobuf==5.29.6
     # via
     #   -r requirements.all.txt
     #   mypy-protobuf
